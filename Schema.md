@@ -1,0 +1,93 @@
+# Postgres Database Schema
+
+## `users`
+
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | not null, primary key |
+| `username` | string | not null, indexed, unique |
+| `email` | string | not null, indexed, unique |
+| `password_digest` | string | not null |
+| `session_token` | string | not null, indexed, unique |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+
+## `posts`
+
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | not null, primary key |
+| `title` | string | not null |
+| `body` | text | |
+| `media` | string | |
+| `link` | string | |
+| `poster_id` | integer | not null, indexed |
+| `community_id` | integer | not null, indexed |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+* index on `poster_id`
+* index on `community_id`
+
+## `comments`
+
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | not null, primary key |
+| `message` | text | not null |
+| `post_id` | integer | not null, indexed |
+| `parent_comment_id` | integer | indexed |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+* index on `post_id`
+* index on `parent_comment_id`
+
+## `votes`
+
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | not null, primary key |
+| `vote` | boolean | not null |
+| `user_id` | integer | not null, indexed |
+| `parent_id` | integer | not null, indexed |
+| `parent_type` | string | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+* index on `user_id`
+* index on `parent_id`
+
+## `saves`
+
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | not null, primary key |
+| `user_id` | integer | not null, indexed |
+| `parent_id` | integer | not null, indexed |
+| `parent_type` | string | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+* index on `user_id`
+* index on `parent_id`
+
+## `follows`
+
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | not null, primary key |
+| `user_id` | integer | not null, indexed |
+| `community_id` | integer | not null, indexed |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+* index on `user_id`
+* index on `community_id`
+
+## `communities`
+
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | not null, primary key |
+| `about` | text | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
