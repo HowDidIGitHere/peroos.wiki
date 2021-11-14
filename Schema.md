@@ -36,11 +36,13 @@
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `message` | text | not null |
+| `content` | text | not null |
+| `commenter_id` | integer | not null, indexed |
 | `post_id` | integer | not null, indexed |
 | `parent_comment_id` | integer | indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+* index on `commenter_id`
 * index on `post_id`
 * index on `parent_comment_id`
 
