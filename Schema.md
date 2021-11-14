@@ -90,7 +90,7 @@
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `sub` | string | not null, unique, indexed |
+| `sub` | string | not null, indexed, unique |
 | `about` | text | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
