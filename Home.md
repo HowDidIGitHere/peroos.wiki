@@ -7,5 +7,7 @@ Special-Spork, a Reddit clone, is a social media application that allows its use
 [Special Spork]()
 
 * [MVP List](https://github.com/HowDidIGitHere/special-spork/wiki/MVP-List)
-* [Sample State](https://github.com/HowDidIGitHere/special-spork/wiki/Sample-State)
 * [Schema](https://github.com/HowDidIGitHere/special-spork/wiki/Schema)
+* [Sample State](https://github.com/HowDidIGitHere/special-spork/wiki/Sample-State)
+* [Frontend Routes and Components](https://github.com/HowDidIGitHere/special-spork/wiki/Frontend-Routes)
+* [Backend Routes](https://github.com/HowDidIGitHere/special-spork/wiki/Backend-Routes)
