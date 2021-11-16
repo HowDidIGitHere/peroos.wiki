@@ -30,6 +30,8 @@
 | `updated_at` | datetime | not null |
 * index on `poster_id`
 * index on `community_id`
+* `poster_id` is a reference to an id in the `users` table
+* `community_id` is a reference to an id in the `communities` table
 
 ## `comments`
 
@@ -45,6 +47,9 @@
 * index on `commenter_id`
 * index on `post_id`
 * index on `parent_comment_id`
+* `commenter_id` is a reference to an id in the `users` table
+* `post_id` is a reference to an id in the `posts` table
+* `parent_comment_id` is a reference to an id in the `comments` table
 
 ## `votes`
 
@@ -59,6 +64,9 @@
 | `updated_at` | datetime | not null |
 * index on `user_id`
 * index on `parent_id`
+* `user_id` is a reference to an id in the `users` table
+* `parent_id` is a reference to an id in either the `posts` or `comments` table
+   * determined by the `parent_type`
 
 ## `saves`
 
@@ -72,6 +80,9 @@
 | `updated_at` | datetime | not null |
 * index on `user_id`
 * index on `parent_id`
+* `user_id` is a reference to an id in the `users` table
+* `parent_id` is a reference to an id in either the `posts` or `comments` table
+   * determined by the `parent_type`
 
 ## `follows`
 
@@ -84,6 +95,8 @@
 | `updated_at` | datetime | not null |
 * index on `user_id`
 * index on `community_id`
+* `user_id` is a reference to an id in the `users` table
+* `communities_id` is a reference to an id in the `communities` table
 
 ## `communities`
 
