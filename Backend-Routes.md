@@ -5,7 +5,7 @@
 
 ## API Endpoints
 ### `users`
-* `GET /api/users` - Returns the user information of a community creator/poster/commenter, and for User Search feature
+* `GET /api/users/:id` - Returns the information of a single user
 * `POST /api/users` - Sign up
 
 ### `session`
@@ -20,7 +20,6 @@
 * `DELETE /api/posts/:id` - Deletes post
 
 ### `comments`
-* `GET /api/comments` - Returns relevant comments (filtered by `parent_id` and `parent_type`)
 * `GET /api/comments/:id` - Returns comment
 * `POST /api/comments` - Creates new comment
 * `PATCH /api/comments/:id` -  Edits comment
@@ -44,3 +43,6 @@
 * `POST /api/communities` - Creates a new community
 * `PATCH /api/communities/:id` - Edits a community
 * `DELETE /api/communities/:id` - Deletes a community
+
+### `search`
+* `GET /api/search` - Searches users and communities for user input
