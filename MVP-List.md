@@ -1,5 +1,5 @@
 # MVP List
-Special-Spork, a Reddit clone, is a social media application that allows its users to connect to each other based on shared interests. They can make posts, leave comments, up or down vote, and create or follow communities.
+At-A-Glance, a Reddit clone, is a social media application that allows its users to connect to each other based on shared interests. They can make posts, leave comments, up or down vote, and create or follow communities.
 
 ### 1. Hosting on Heroku (tbd)
 
