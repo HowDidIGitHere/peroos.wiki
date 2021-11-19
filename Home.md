@@ -1,10 +1,10 @@
-Welcome to the At a Glance wiki!
+Welcome to the At A Glance wiki!
 
-At-a-Glance, a Reddit clone, is a social media application that allows its users to connect to each other based on shared interests.
+At-A-Glance, a Reddit clone, is a social media application that allows its users to connect to each other based on shared interests.
 
-# At a Glance Design Documents
+# At A Glance Design Documents
 
-[At a Glance]()
+[At A Glance]()
 
 * [MVP List](https://github.com/HowDidIGitHere/at-a-glance/wiki/MVP-List)
 * [Schema](https://github.com/HowDidIGitHere/at-a-glance/wiki/Schema)
