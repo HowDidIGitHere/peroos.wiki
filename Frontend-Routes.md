@@ -1,8 +1,59 @@
 # Frontend Routes
+
+### Available when Logged out
 * `/`
-   * `Splash`
-* `/login`
-   * `SessionForm`
-* `/signup`
-   * `SessionForm`
-* REST TO BE CONTINUED
+   * `loginModal`
+      * `SessionForm`
+   * `signupModal`
+      * `SessionForm`
+   * `Navbar`
+      * `Searchbar`
+   * `Feed`
+   * `TopCommunities`
+   * `Footer`
+* `/r/:communityTitle`
+   * `Navbar`
+      * `Searchbar`
+   * `Feed`
+   * `Communitybar`
+   * `About`
+* `/r/:communityTitle/comments/:postId`
+   * `Navbar`
+      * `Searchbar`
+   * `PostDisplay`
+   * `CommentFeed`
+* `/subreddits/leaderboard`
+   * `Navbar`
+      * `Searchbar`
+   * `CommunitiesList`
+   * `TopCommunities`
+   * `BrowseCommunitiesAlphabet`
+### Available when Logged In
+* `/`
+   * `Navbar`
+      * `Searchbar`
+   * `CreatePostForm`
+   * `Feed`
+   * `TopCommunities`
+   * `HomeDesc`
+      * `CreatePost`
+      * `CreateCommunity`
+   * `Footer`
+* `/r/:communityTitle`
+   * `Navbar`
+      * `Searchbar`
+   * `Feed`
+   * `Communitybar`
+   * `About`
+* `/r/:communityTitle/comments/:postId`
+   * `Navbar`
+      * `Searchbar`
+   * `PostDisplay`
+   * `CommentForm`
+   * `CommentFeed`
+* `/subreddits/leaderboard`
+   * `Navbar`
+      * `Searchbar`
+   * `CommunitiesList`
+   * `TopCommunities`
+   * `BrowseCommunitiesAlphabet`
