@@ -1,5 +1,5 @@
 # MVP List
-At-A-Glance, a Reddit clone, is a social media application that allows its users to connect to each other based on shared interests. They can make posts, leave comments, up or down vote, and create or follow communities.
+Peroos, a Reddit clone, is a social media application that allows its users to connect to each other based on shared interests. They can make posts, leave comments, up or down vote, and create or follow communities.
 
 ### 1. Hosting on Heroku (tbd)
 
@@ -7,15 +7,15 @@ At-A-Glance, a Reddit clone, is a social media application that allows its users
 * Users can sign up, login, and logout
 * Users can use a demo login to see how the site works
 
-### 3. Posts and Comments (tbd, 2 days)
-* Logged in users can make posts with text, pictures, videos, or links
-* Logged in users can leave comments on others' posts or comments
-* Anyone can view these posts and their associated comments
-
-### 4. Communities and Follows (tbd, 1 day)
+### 3. Communities and Follows (tbd, 1 day)
 * Logged in users can create new communities
 * Logged in users can follow communities
 * Communities will display member follow count
+
+### 4. Posts and Comments (tbd, 2 days)
+* Logged in users can make posts with text, pictures, videos, or links
+* Logged in users can leave comments on others' posts or comments
+* Anyone can view these posts and their associated comments
 
 ### 5. Up/Down Votes and Saves(tbd, 2 days)
 * Logged in users can up or down votes posts or comments
