@@ -13,17 +13,20 @@
    * `Feed`
    * `Communitybar`
    * `About`
+   * `Footer`
 * `/:communityTitle/comments/:postId`
    * `Navbar`
       * `Searchbar`
    * `PostDisplay`
    * `CommentFeed`
+   * `Footer`
 * `/communities`
    * `Navbar`
       * `Searchbar`
    * `CommunitiesList`
    * `TopCommunities`
    * `BrowseCommunitiesAlphabet`
+   * `Footer`
 
 ### Available when Logged out
 * `/`
