@@ -108,7 +108,7 @@
     }
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    session: ["Incorrect username/password combination"],
     postForm: ["Post title cannot be blank"],
     commentForm: ["Comment content cannot be blank"],
     communityForm: ["Community sub and about cannot be blank"],
