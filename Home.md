@@ -1,10 +1,10 @@
-Welcome to the At A Glance wiki!
+Welcome to the Peroos wiki!
 
-At-A-Glance, a Reddit clone, is a social media application that allows its users to connect to each other based on shared interests.
+Peroos, a Reddit clone, is a social media application that allows its users to connect to each other based on shared interests.
 
-# At A Glance Design Documents
+# Peroos Design Documents
 
-[At A Glance]()
+[Peroos]()
 
 * [MVP List](https://github.com/HowDidIGitHere/at-a-glance/wiki/MVP-List)
 * [Schema](https://github.com/HowDidIGitHere/at-a-glance/wiki/Schema)
