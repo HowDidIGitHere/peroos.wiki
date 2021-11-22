@@ -107,6 +107,9 @@
       }
     }
   },
+  ui: {
+    modal: 'login'
+  },
   errors: {
     session: ["Incorrect username/password combination"],
     postForm: ["Post title cannot be blank"],
