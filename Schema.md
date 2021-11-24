@@ -103,6 +103,9 @@
 | `id` | integer | not null, primary key |
 | `sub` | string | not null, indexed, unique |
 | `about` | text | not null |
+| `creator_id` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * index on `sub, unique: true`
+* index on `creator_id`
+* `creator_id` is a reference to an id in the `users` table
