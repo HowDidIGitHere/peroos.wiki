@@ -103,7 +103,7 @@
 | `id` | integer | not null, primary key |
 | `sub` | string | not null, indexed, unique |
 | `about` | text | not null |
-| `creator_id` | integer | not null |
+| `creator_id` | integer | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * index on `sub, unique: true`
