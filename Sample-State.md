@@ -103,7 +103,8 @@
       1: {
         id: 1,
         sub: "Derpy Animals",
-        about: "Anything and everything about derpy animals!"
+        about: "Anything and everything about derpy animals!",
+        icon: "https://some.derpydogpic.com/picture.jpg"
       }
     }
   },
