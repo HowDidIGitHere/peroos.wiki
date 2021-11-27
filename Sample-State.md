@@ -100,11 +100,12 @@
       }
     },
     communities: {
-      1: {
+      "DerpyAnimals": {
         id: 1,
-        sub: "Derpy Animals",
+        sub: "DerpyAnimals",
         about: "Anything and everything about derpy animals!",
-        icon: "https://some.derpydogpic.com/picture.jpg"
+        icon: "https://some.derpydogpic.com/picture.jpg",
+        creator_id: 1
       }
     }
   },
