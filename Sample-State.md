@@ -105,7 +105,10 @@
         sub: "DerpyAnimals",
         about: "Anything and everything about derpy animals!",
         icon: "https://some.derpydogpic.com/picture.jpg",
-        creator_id: 1
+        banner: "https://wide.dog.com/banner.jpg",
+        creator_id: 1,
+        follower_count: 2,
+        followed_by_current_user: true
       }
     }
   },
