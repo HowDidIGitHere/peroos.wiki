@@ -108,7 +108,8 @@
         banner: "https://wide.dog.com/banner.jpg",
         creator_id: 1,
         follower_count: 2,
-        followed_by_current_user: true
+        followed_by_current_user: true,
+        cake_date: "Nov 28, 2021"
       }
     }
   },
